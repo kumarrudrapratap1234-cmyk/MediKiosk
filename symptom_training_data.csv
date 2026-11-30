@@ -1,0 +1,588 @@
+text,labels
+The cough is worse in the early morning,cough
+I have been coughing and feeling exhausted,cough|fatigue
+I have soreness across the front of my chest,chest_pain
+I fell and hurt my arm,injury
+I have a headache at the base of my skull,headache
+My skin has been itching,skin_problem
+I feel like my bladder is not emptying fully,urinary_problem
+My chest feels uncomfortable,chest_pain
+My energy levels have been low for days,fatigue
+I have pain after a sports injury,injury
+There is pain in the centre of my belly,abdominal_pain
+My fever started with stomach discomfort,abdominal_pain|fever
+I feel pain in the lower abdomen,abdominal_pain
+I bumped my leg and now there is a bruise,injury
+I fell while cycling and scraped my arm,injury
+I have urinary urgency,urinary_problem
+"The fever started first, then the cough began",fever|cough
+There is a band-like pain around my head,headache
+My body feels unusually warm,fever
+I am getting a temperature at night,fever
+I have itching on both legs,skin_problem
+I have a minor burn on my forearm,injury
+There is a scaly patch on my elbow,skin_problem
+My throat makes me cough repeatedly,cough
+My chest feels painful after physical activity,chest_pain
+The upper part of my stomach hurts,abdominal_pain
+I strained my leg while running,injury
+My head has been aching since morning,headache
+I injured my finger while playing sport,injury
+My temperature has been above normal,fever
+I cut my palm on a sharp edge,injury
+My belly is aching,abdominal_pain
+I bumped my knee against a table,injury
+I have a temperature and pain across my forehead,fever|headache
+I injured my ankle while stepping off a curb,injury
+I have fever but no cough,fever
+I feel fatigued even after resting,fatigue
+My stomach hurts even when I am resting,abdominal_pain
+The stomach pain began last night,abdominal_pain
+I have a chesty cough,cough
+I feel feverish and have a throbbing headache,fever|headache
+I feel bladder discomfort after urinating,urinary_problem
+I feel low on energy after minor activity,fatigue
+I have discomfort across my lower belly,abdominal_pain
+I cough and bring up sputum,cough
+I am coughing up a small amount of phlegm,cough
+I have difficulty starting urination,urinary_problem
+I am experiencing a high temperature,fever
+My skin has small red marks,skin_problem
+There are itchy patches on my back,skin_problem
+I have a sensation of swaying,dizziness
+My urination pattern has changed recently,urinary_problem
+I keep needing to use the toilet,urinary_problem
+"I fell and bruised my arm, and the area is sore",injury
+There is tightness in my chest,chest_pain
+I feel an ache in the upper left abdomen,abdominal_pain
+I have discomfort and pain in my head,headache
+I have a headache,headache
+My head hurts and I feel feverish,fever|headache
+There is a sharp pain in my stomach area,abdominal_pain
+My stomach feels painful and tender,abdominal_pain
+My head hurts after working for a long time,headache
+I get tired much more quickly than before,fatigue
+I keep coughing and feel pain around my breastbone,chest_pain|cough
+I fell and hurt my chest area,injury|chest_pain
+I have a temperature and chills,fever
+I have pressure around my forehead,headache
+I have been feeling drained lately,fatigue
+I have stomach pain after eating,abdominal_pain
+I feel off balance when I walk,dizziness
+I noticed red spots on my stomach,skin_problem
+I have been feeling dizzy since yesterday,dizziness
+I injured my toe when I dropped something on it,injury
+I bumped my head during a fall,injury
+I have pain around the top of my head,headache
+I have been feeling unusually exhausted,fatigue
+I have pain near the right lower abdomen,abdominal_pain
+I feel exhausted after doing small tasks,fatigue
+I have swelling and redness around a skin area,skin_problem
+I cough several times every hour,cough
+I cough more when I lie down,cough
+I have fever and cough,fever|cough
+My chest hurts when I change position,chest_pain
+I feel dizzy and have a headache,dizziness|headache
+I have a red patch on my cheek,skin_problem
+My skin feels unusually dry and rough,skin_problem
+There is a rash across my neck,skin_problem
+There are flaky patches on my scalp,skin_problem
+I have been having abdominal discomfort,abdominal_pain
+I feel dizzy when I bend down,dizziness
+My head hurts and I feel lightheaded when standing,headache|dizziness
+I feel as though I might lose my balance,dizziness
+I have a burning discomfort in my upper abdomen,abdominal_pain
+There is a dry cough that will not go away,cough
+I am coughing up mucus,cough
+I hit my head against a low shelf,injury
+The lower part of my belly is uncomfortable,abdominal_pain
+I have itching and redness,skin_problem
+I noticed spots on my legs,skin_problem
+My usual activities are making me very tired,fatigue
+I have an occasional cough during the day,cough
+I feel feverish and I am coughing,fever|cough
+The pain in my head is not constant,headache
+My skin has become irritated,skin_problem
+I cough whenever my throat feels irritated,cough
+I have a fever today,fever
+I feel drowsy and tired during the afternoon,fatigue
+I have a sense of imbalance,dizziness
+I feel an urgent need to pass urine,urinary_problem
+There is mucus when I clear my throat by coughing,cough
+I have an irritating cough,cough
+I need to urinate more often than usual,urinary_problem
+My head aches on both sides,headache
+I have persistent fatigue,fatigue
+I have dry patches on my hands,skin_problem
+I hurt my hand while moving a box,injury
+My cough started after a cold,cough
+I have a fever and feel unusually tired,fever|fatigue
+I feel an ache in the upper right abdomen,abdominal_pain
+I feel worn out by simple activities,fatigue
+I experience brief dizzy spells,dizziness
+I feel sleepy and low on energy,fatigue
+I feel like I need to rest constantly,fatigue
+I have been feeling feverish for two days,fever
+I have swelling after twisting my ankle,injury
+I feel woozy after getting up,dizziness
+I get headaches in the evening,headache
+My temperature is high and I feel exhausted,fever|fatigue
+I feel exhausted,fatigue
+I am coughing but it is not bringing anything up,cough
+I am worried because my temperature is elevated,fever
+I get dizzy spells during the day,dizziness
+My dizziness started earlier today,dizziness
+"I have fever, cough, and headache",fever|cough|headache
+I feel tired and have a dull headache,headache|fatigue
+My bladder feels uncomfortable,urinary_problem
+The coughing keeps disturbing my sleep,cough
+I get lightheaded when I stand from a chair,dizziness
+I twisted my ankle while walking,injury
+I have chest pain that started yesterday,chest_pain
+I get tired very easily,fatigue
+I am more tired than I usually am,fatigue
+I have an injury from a recent fall,injury
+I have ongoing tiredness,fatigue
+I have dizziness,dizziness
+I cannot seem to stop coughing,cough
+I have lightheaded spells and low energy,dizziness|fatigue
+I felt unusually warm during the afternoon,fever
+I feel dizzy,dizziness
+I have frequent urination during the day,urinary_problem
+I have abdominal pain,abdominal_pain
+My abdomen hurts after eating,abdominal_pain
+I have pain while passing urine,urinary_problem
+I have head pain along with a spinning feeling,headache|dizziness
+My belly hurts more after food,abdominal_pain
+Passing urine burns and my lower belly hurts,urinary_problem|abdominal_pain
+I have difficulty emptying my bladder,urinary_problem
+I have a urinary discomfort and abdominal cramping,urinary_problem|abdominal_pain
+I am bringing up mucus when I cough,cough
+I twisted my ankle and now feel pain when walking,injury
+I have dizziness that comes and goes,dizziness
+I have been having a mild fever,fever
+I feel pain in the middle of my chest,chest_pain
+I feel an aching sensation around my ribs and chest,chest_pain
+I have a fever that comes and goes,fever
+My abdomen feels sore when touched,abdominal_pain
+My cough gets worse at night,cough
+My chest hurts when I cough,chest_pain|cough
+I feel pressure in my lower urinary area,urinary_problem
+There are tiny blisters on my hand,skin_problem
+I developed a cough over the weekend,cough
+There is irritation on my face,skin_problem
+I keep clearing my throat and coughing,cough
+I feel lightheaded when I stand up,dizziness
+I injured my knee while playing,injury
+The pain is around my belly button,abdominal_pain
+My belly starts hurting after meals,abdominal_pain
+I noticed a new rash after using a soap,skin_problem
+I have a raised rash on my leg,skin_problem
+My urine stream seems weaker than usual,urinary_problem
+I have pain in the middle of my chest,chest_pain
+I have a cough and soreness in my chest,chest_pain|cough
+I feel faint and dizzy,dizziness
+I get stomach pain after drinking milk,abdominal_pain
+My temples are throbbing,headache
+I slipped on the stairs and hurt my foot,injury
+I have trouble keeping my balance,dizziness
+I hurt my back lifting something,injury
+I have been getting headaches lately,headache
+My fever began earlier today,fever
+I get a coughing spell when speaking,cough
+I lose my balance sometimes,dizziness
+I have a fever and bring up mucus when coughing,fever|cough
+I twisted my wrist while opening a jar,injury
+I get pain in my chest when moving,chest_pain
+My fever started and now I have a cough,fever|cough
+I have recurring fever,fever
+There is a heavy feeling in my chest,chest_pain
+I have burning while urinating and lower abdominal discomfort,urinary_problem|abdominal_pain
+My skin is red and has itchy bumps,skin_problem
+I have been feeling giddy since morning,dizziness
+I feel feverish on and off,fever
+I am coughing frequently and feel worn out,cough|fatigue
+I feel aching inside my head,headache
+I have a rash on my arm,skin_problem
+My forehead has been hurting since yesterday,headache
+I woke up with a headache,headache
+I burned my finger,injury
+I struggle to stay alert during the day,fatigue
+I feel hot even while resting,fever
+I have been having head pain since last night,headache
+There is blood in my urine,urinary_problem
+I started coughing a few days ago,cough
+I have a cut on my hand,injury
+I feel a burning sensation while peeing,urinary_problem
+I have frequent urination and pain in my lower abdomen,urinary_problem|abdominal_pain
+I am coughing and feeling feverish,fever|cough
+I feel the need to urinate often and have bladder-area pain,urinary_problem|abdominal_pain
+I have a constant feeling of exhaustion,fatigue
+My chest has been aching for an hour,chest_pain
+My head feels unsteady when I move,dizziness
+The pain is near my left breastbone,chest_pain
+My head hurts,headache
+I feel an ache on the left side of my chest,chest_pain
+I hit my head accidentally,injury
+I have a fever with body ache and headache,headache|fever
+I feel lightheaded when walking,dizziness
+I have been checking my temperature because I feel feverish,fever
+I have a bruise on my arm after a fall,injury
+I have a brief pain in my chest from time to time,chest_pain
+I notice mucus after coughing,cough
+I cannot stop coughing,cough
+I have persistent tiredness,fatigue
+The pain is located on one side of my chest,chest_pain
+I have a tickly cough,cough
+I noticed a rash on my upper body,skin_problem
+I feel a pulsing sensation with my headache,headache
+My head feels heavy and painful,headache
+My temperature is high and I keep coughing,fever|cough
+I have a dull ache in my head,headache
+The centre of my chest feels sore,chest_pain
+I have abdominal pain that started today,abdominal_pain
+My head feels like it is spinning,dizziness
+I have been feeling weak and exhausted,fatigue
+I have pain in my lower abdomen,abdominal_pain
+The floor seems to move beneath me,dizziness
+I have cough and chest discomfort,cough|chest_pain
+I strained my back while lifting,injury
+There is pain under my left chest area,chest_pain
+My belly has been aching for two days,abdominal_pain
+"I fell and hurt my head, and now I have a headache",injury|headache
+I have had a cough along with a fever since yesterday,fever|cough
+I scraped my knee on the ground,injury
+I injured my lower leg yesterday,injury
+My skin burns and feels irritated,skin_problem
+I slipped and hurt my back,injury
+I have a red rash on my arm,skin_problem
+The back of my head hurts,headache
+I cut my finger while cooking,injury
+I get exhausted very easily,fatigue
+My body feels tired most of the day,fatigue
+I feel as if I am spinning while standing,dizziness
+I have recurring pain in my abdomen,abdominal_pain
+I feel like I have a temperature,fever
+I hurt my shoulder in a fall,injury
+I have been feeling pain behind my breastbone,chest_pain
+There are red spots on my skin,skin_problem
+There is a cramping pain in my lower belly,abdominal_pain
+I feel a burning sensation when peeing,urinary_problem
+I feel too tired to do my usual activities,fatigue
+I woke up feeling feverish,fever
+I feel a tickle in my throat and then cough,cough
+I have a dull ache in the chest area,chest_pain
+I feel feverish and have no energy,fever|fatigue
+I have a headache and feel exhausted,headache|fatigue
+I feel tired and unable to concentrate,fatigue
+I have abdominal discomfort and episodes of dizziness,abdominal_pain|dizziness
+I get pain around my navel,abdominal_pain
+My chest hurts,chest_pain
+I have abdominal pain along with a temperature,abdominal_pain|fever
+I wake up tired even after sleeping,fatigue
+The fever seems to return in the evening,fever
+The pain is near my right breastbone,chest_pain
+I have pain near the left lower abdomen,abdominal_pain
+The headache is mostly on the left side,headache
+My cough and fever began around the same time,fever|cough
+My head spins when I get up,dizziness
+I get pain in the front of my head,headache
+I have a stinging feeling when I pee,urinary_problem
+I have an unusual patch on my skin,skin_problem
+My chest is sore on both sides,chest_pain
+My skin is swollen and itchy,skin_problem
+I have been lacking energy since yesterday,fatigue
+I noticed a fever when I checked my temperature,fever
+I feel dizzy and tired throughout the day,dizziness|fatigue
+I am running a temperature,fever
+I started feeling feverish last night,fever
+There is a sharp pain in my chest,chest_pain
+I feel completely worn down,fatigue
+I have had a continuous headache today,headache
+My headache started a few hours ago,headache
+There is pressure in my chest,chest_pain
+I keep needing to use the toilet to pee,urinary_problem
+I have a tight feeling in my chest,chest_pain
+There are bumps along my forehead,skin_problem
+I have pain where I hit my knee,injury
+There is pain in my forehead,headache
+I injured my shoulder while lifting something,injury
+I feel weak and have a fever,fever|fatigue
+I wake up feeling exhausted,fatigue
+I felt feverish after waking up,fever
+I have been coughing for three days,cough
+I am urinating more often at night,urinary_problem
+The surroundings seem to move when I turn my head,dizziness
+I am experiencing head pain,headache
+I have had a cough for three days,cough
+I feel tired despite getting enough sleep,fatigue
+My skin is peeling near my fingers,skin_problem
+I have a dry cough at bedtime,cough
+I measured my temperature and it was high,fever
+I have a dull ache in my belly,abdominal_pain
+I am bringing up sputum when coughing,cough
+I have an itchy area behind my knee,skin_problem
+I need to pass urine again soon after going,urinary_problem
+There is a spinning feeling in my head,dizziness
+I feel pain on the right side of my abdomen,abdominal_pain
+My stomach hurts and I have a fever,abdominal_pain|fever
+There is a pounding feeling in my head,headache
+I got a cut while using a tool,injury
+I pass only a small amount of urine each time,urinary_problem
+The cough is mostly dry,cough
+My chest discomfort has lasted since afternoon,chest_pain
+I have a persistent cough,cough
+I noticed pain during urination today,urinary_problem
+I feel dizzy after changing position,dizziness
+I had a temperature this morning,fever
+I have fever with a headache,fever|headache
+I have a skin rash and itching,skin_problem
+The back of my head is aching,headache
+I become unsteady when I walk in a straight line,dizziness
+I have been unusually sleepy during the day,fatigue
+I feel discomfort in my urinary tract,urinary_problem
+I have a burning feeling in my chest,chest_pain
+My cough comes in repeated bursts,cough
+I have a skin allergy,skin_problem
+I have been having fever since Monday,fever
+I pulled a muscle while exercising,injury
+I twisted my ankle,injury
+My stomach hurts when I move around,abdominal_pain
+There is pain when I empty my bladder,urinary_problem
+Passing urine has become uncomfortable,urinary_problem
+My cough has continued for a week,cough
+I twisted my knee during a game,injury
+I hit my head in a fall and have head pain,injury|headache
+I feel that I have to urinate all the time,urinary_problem
+I become dizzy after standing for a while,dizziness
+I have discomfort while passing urine,urinary_problem
+I keep feeling feverish during the day,fever
+I have swelling after a fall,injury
+I have a dry cough,cough
+There are bumps on my skin,skin_problem
+I need to urinate during the night several times,urinary_problem
+I have pain below my ribs in the stomach area,abdominal_pain
+I have had head pain since morning,headache
+My cough is tiring me out,cough|fatigue
+I have been feeling hot and unwell,fever
+I feel sluggish throughout the morning,fatigue
+My head aches and I have low energy,headache|fatigue
+There are itchy spots on my feet,skin_problem
+The left side of my chest hurts,chest_pain
+I have very little energy today,fatigue
+I am having trouble passing urine,urinary_problem
+I have pain near my bladder when urinating,urinary_problem
+The right side of my chest hurts,chest_pain
+I wake up repeatedly to pass urine,urinary_problem
+I have a headache that comes and goes,headache
+I have a cough and feel very tired,cough|fatigue
+I get dizzy when standing and feel very tired,dizziness|fatigue
+I get a dizzy feeling when I turn around,dizziness
+I have been feverish and coughing for two days,fever|cough
+There is pain on the right side of my abdomen,abdominal_pain
+I feel lightheaded in the afternoon,dizziness
+I feel pain on one side of my head,headache
+I have chest discomfort and a cough,chest_pain|cough
+I feel pressure when my bladder is full,urinary_problem
+My urine stream is weak,urinary_problem
+I have head pain and unusual tiredness,headache|fatigue
+I have a temperature and cramping in my abdomen,abdominal_pain|fever
+I have an itchy rash on my arms and neck,skin_problem
+I have been experiencing spinning sensations,dizziness
+I have an ache around my chest wall,chest_pain
+It hurts when I urinate,urinary_problem
+A headache has been bothering me all morning,headache
+I have had a raised temperature since yesterday,fever
+I have bouts of coughing in the morning,cough
+I have a wound on my leg,injury
+There is a stinging pain when I pass urine,urinary_problem
+I am passing urine more frequently today,urinary_problem
+My wrist hurts after I fell,injury
+The thermometer shows a high temperature,fever
+I injured my ankle and it is painful and swollen,injury|chest_pain
+I have been coughing since yesterday,cough
+I have been unwell with a fever for a short while,fever
+My temperature has been high since yesterday,fever
+I have had a fever for two days,fever
+A headache has been bothering me while I feel drained,headache|fatigue
+I have discomfort in the upper chest,chest_pain
+I have unusual weakness,fatigue
+I have a small cut and soreness on my finger,injury
+I have a mild cough after waking up,cough
+The headache is mostly on the right side,headache
+I have trouble finding the energy to move around,fatigue
+I have a frequent urge to pee,urinary_problem
+It hurts near the end of urination,urinary_problem
+I feel tired all the time,fatigue
+I have a chesty cough with phlegm,cough
+I have no energy,fatigue
+My abdomen hurts and I feel lightheaded,abdominal_pain|dizziness
+I keep coughing,cough
+I have a small cut on my foot,injury
+My head has been hurting for two days,headache
+My head hurts but I do not feel dizzy,headache
+My skin looks irritated around the neck,skin_problem
+My cough is keeping me awake and I feel tired,cough|fatigue
+I feel dizzy along with cramping in my belly,abdominal_pain|dizziness
+I fell from a step and hurt my hip,injury
+I have had fever symptoms since this morning,fever
+There is a headache near my temples,headache
+I fell and hurt my wrist,injury
+I have chest pain,chest_pain
+My skin has become red in one area,skin_problem
+There is a rash on my face,skin_problem
+There is discomfort in the upper part of my belly,abdominal_pain
+I have a slow urine flow,urinary_problem
+My temperature keeps going up and down,fever
+My head feels sore and painful,headache
+The pain is mainly around my temples,headache
+I feel pressure across my chest,chest_pain
+The thermometer showed a fever reading,fever
+One side of my head is hurting,headache
+I feel hot and feverish,fever
+I have been feeling hot for several hours,fever
+My skin is itchy,skin_problem
+I feel dizzy and have pain near my temples,headache|dizziness
+I have difficulty passing urine,urinary_problem
+I have been feeling hot since yesterday evening,fever
+I have been more fatigued than normal,fatigue
+There has been a temperature for the last few days,fever
+I have pain across my forehead,headache
+The room feels like it is spinning,dizziness
+I have discomfort while urinating,urinary_problem
+My abdominal pain comes and goes,abdominal_pain
+My body feels hot and I think I have fever,fever
+My temperature was high when I checked it,fever
+I feel pain around the centre of my rib cage,chest_pain
+I have a fever,fever
+I have pain in the lower urinary area,urinary_problem
+There are small bumps on my skin,skin_problem
+My abdomen has been hurting since yesterday,abdominal_pain
+I have a floating sensation,dizziness
+There is phlegm when I cough,cough
+My stomach has been uncomfortable all day,abdominal_pain
+I get chest discomfort when I move,chest_pain
+My stomach has been hurting since morning,abdominal_pain
+I have a patch of discoloured skin,skin_problem
+I have been feeling run down for a week,fatigue
+My temperature has remained high today,fever
+My skin feels rough in several places,skin_problem
+I feel weak throughout the day,fatigue
+I have pain around my stomach area,abdominal_pain
+I feel faint but have not passed out,dizziness
+I have recurring episodes of fever,fever
+My stomach hurts and I feel dizzy,abdominal_pain|dizziness
+My balance feels different today,dizziness
+I have a spinning sensation when lying down,dizziness
+I feel an uncomfortable sensation in my chest,chest_pain
+I have a temperature but have not measured it,fever
+My chest hurts when I press the area,chest_pain
+I have been feeling tired for a week,fatigue
+My hands are itchy and red,skin_problem
+There is a throbbing pain in my head,headache
+I feel pain while urinating,urinary_problem
+My chest has been hurting since morning,chest_pain
+My skin is unusually dry and flaky,skin_problem
+I think I may be running a fever,fever
+I notice discomfort around my breastbone,chest_pain
+There is a persistent ache in my chest,chest_pain
+My chest pain comes and goes,chest_pain
+I have been lacking stamina lately,fatigue
+My chest started hurting this morning,chest_pain
+My tummy hurts and feels uncomfortable,abdominal_pain
+I noticed a change in how often I urinate,urinary_problem
+My cough is frequent but mostly dry,cough
+There is a tight cramping feeling in my abdomen,abdominal_pain
+The chest area feels tight and uncomfortable,chest_pain
+My arms have developed an itchy rash,skin_problem
+I am having episodes of vertigo,dizziness
+I have pain in the area below my stomach,abdominal_pain
+I have recurring chest discomfort,chest_pain
+I feel pain in the upper middle chest,chest_pain
+I feel dizzy whenever I get up quickly,dizziness
+I have a stomach ache,abdominal_pain
+The cough has not settled down,cough
+I feel feverish and have pain in my lower belly,abdominal_pain|fever
+My stomach hurts and I feel off balance,abdominal_pain|dizziness
+I have a headache and feel dizzy,headache|dizziness
+I have trouble holding my urine,urinary_problem
+I feel faint and unsteady,dizziness
+I feel mentally and physically drained,fatigue
+I am feeling feverish without knowing the exact temperature,fever
+There is discomfort in my chest,chest_pain
+I have a tickly feeling that makes me cough,cough
+I have a recurring headache,headache
+I landed awkwardly and hurt my ankle,injury
+My stomach keeps hurting after meals,abdominal_pain
+I have discomfort in the lower urinary area,urinary_problem
+The room seems to spin around me,dizziness
+I have a skin eruption on my chest,skin_problem
+I need to urinate very often,urinary_problem
+I have a cough with a little phlegm,cough
+I feel unsteady on my feet,dizziness
+I have a rash that has spread across my arm,skin_problem
+I feel an ache around my waist and belly,abdominal_pain
+I keep getting a fever in the evening,fever
+My temperature is higher than it usually is,fever
+I burned my hand while touching a hot pan,injury
+I have felt dizzy several times today,dizziness
+I have a cough along with fever,fever|cough
+I feel hot and have a dry cough,fever|cough
+I feel drained and fatigued,fatigue
+I have cramps in my stomach,abdominal_pain
+I feel drained and feverish today,fever|fatigue
+I feel dizzy when I stand up,dizziness
+My head hurts more when I bend forward,headache
+I hurt my ribs after falling,injury
+I feel unsteady and unusually exhausted,dizziness|fatigue
+I have a cough and very low energy,cough|fatigue
+I feel pain in the middle of my abdomen,abdominal_pain
+I have been coughing for several days,cough
+I hurt my elbow when I fell,injury
+I have a small fluid-filled blister,skin_problem
+My dizziness comes with a drained feeling,dizziness|fatigue
+My skin feels irritated and itchy,skin_problem
+I am running a temperature and coughing at night,fever|cough
+I have a cough,cough
+My fever comes with a headache,fever|headache
+I feel exhausted when I wake up,fatigue
+I feel faint when I get out of bed,dizziness
+My stomach hurts and I feel feverish,abdominal_pain|fever
+My stomach hurts,abdominal_pain
+I have a headache after a long day,headache
+The fever has lasted longer than a day,fever
+I get a headache when I look at a screen,headache
+I have to strain to start urinating,urinary_problem
+I have been coughing more than usual,cough
+I have been feeling unsteady,dizziness
+I have a scrape on my elbow,injury
+A headache comes with episodes of dizziness,headache|dizziness
+There is redness and itching on my skin,skin_problem
+I am experiencing unusual tiredness,fatigue
+I have been tired while running a fever,fever|fatigue
+I get tired before finishing everyday tasks,fatigue
+I have a fever and cough,fever|cough
+I have episodes of lightheadedness,dizziness
+I have headache and fever,headache|fever
+There is a sharp headache above my eye,headache
+I feel a stabbing pain near my chest,chest_pain
+I feel a pressing sensation in my chest,chest_pain
+I have a rash and itching on my skin,skin_problem
+I feel pain on the left side of my abdomen,abdominal_pain
+I feel weak and low on energy,fatigue
+I have stomach pain and feel dizzy,abdominal_pain|dizziness
+I keep coughing throughout the day,cough
+I have a bruise where I hit my arm,injury
+I feel pressure around my head,headache
+The skin around my wrist is itchy,skin_problem
+I have swelling around an injured finger,injury
+My skin is dry and flaky,skin_problem
+There is chest discomfort along with repeated coughing,chest_pain|cough
+I feel feverish and weak,fever
+It burns when I pass urine,urinary_problem
+My head started hurting after lunch,headache
+I cough frequently during the day,cough
+I have a persistent lack of energy,fatigue
+My skin has become sensitive in one spot,skin_problem
+I feel dizzy while sitting down,dizziness
+The headache becomes noticeable in the evening,headache

@@ -1,0 +1,124 @@
+text,labels
+I have a fever,fever
+I am running a temperature,fever
+I feel hot and feverish,fever
+My temperature has been high since yesterday,fever
+I have had a fever for two days,fever
+I keep getting a fever in the evening,fever
+I feel feverish and weak,fever
+I have a temperature and chills,fever
+I have been having fever since Monday,fever
+My body feels hot and I think I have fever,fever
+The thermometer shows a high temperature,fever
+I have recurring fever,fever
+I have a cough,cough
+I keep coughing,cough
+I have a dry cough,cough
+I am coughing up mucus,cough
+There is phlegm when I cough,cough
+I have been coughing for three days,cough
+My cough gets worse at night,cough
+I have a tickly cough,cough
+I cough frequently during the day,cough
+I have a chesty cough,cough
+I am bringing up sputum when coughing,cough
+I cannot stop coughing,cough
+I have a persistent cough,cough
+My head hurts,headache
+I have a headache,headache
+There is pain in my forehead,headache
+The back of my head is aching,headache
+I feel pressure around my head,headache
+I have had head pain since morning,headache
+One side of my head is hurting,headache
+My temples are throbbing,headache
+I have a dull ache in my head,headache
+My head has been hurting for two days,headache
+I get headaches in the evening,headache
+There is a pounding feeling in my head,headache
+My stomach hurts,abdominal_pain
+I have abdominal pain,abdominal_pain
+My belly is aching,abdominal_pain
+I have cramps in my stomach,abdominal_pain
+I feel pain in the lower abdomen,abdominal_pain
+The upper part of my stomach hurts,abdominal_pain
+I have stomach pain after eating,abdominal_pain
+My abdomen has been hurting since yesterday,abdominal_pain
+I get pain around my navel,abdominal_pain
+I have a stomach ache,abdominal_pain
+There is pain on the right side of my abdomen,abdominal_pain
+My tummy hurts and feels uncomfortable,abdominal_pain
+I have chest pain,chest_pain
+My chest hurts,chest_pain
+I feel pain in the middle of my chest,chest_pain
+There is discomfort in my chest,chest_pain
+I have a tight feeling in my chest,chest_pain
+My chest has been hurting since morning,chest_pain
+I feel an ache on the left side of my chest,chest_pain
+There is pressure in my chest,chest_pain
+I get pain in my chest when moving,chest_pain
+My chest feels uncomfortable,chest_pain
+I feel dizzy,dizziness
+I have dizziness,dizziness
+The room feels like it is spinning,dizziness
+I feel lightheaded when I stand up,dizziness
+I am having episodes of vertigo,dizziness
+I feel unsteady on my feet,dizziness
+My head spins when I get up,dizziness
+I feel faint and dizzy,dizziness
+I have been feeling dizzy since yesterday,dizziness
+I lose my balance sometimes,dizziness
+My skin is itchy,skin_problem
+I have a rash on my arm,skin_problem
+There are red spots on my skin,skin_problem
+My skin has become irritated,skin_problem
+I have itching and redness,skin_problem
+There is a rash on my face,skin_problem
+My skin is dry and flaky,skin_problem
+I have a skin allergy,skin_problem
+There are bumps on my skin,skin_problem
+My skin is swollen and itchy,skin_problem
+It hurts when I urinate,urinary_problem
+I have pain while passing urine,urinary_problem
+I need to urinate very often,urinary_problem
+I feel a burning sensation when peeing,urinary_problem
+There is blood in my urine,urinary_problem
+I have difficulty passing urine,urinary_problem
+I have pain in the lower urinary area,urinary_problem
+I keep needing to use the toilet to pee,urinary_problem
+My urine stream is weak,urinary_problem
+I have discomfort while urinating,urinary_problem
+I fell and hurt my arm,injury
+I twisted my ankle,injury
+I have a cut on my hand,injury
+I injured my knee while playing,injury
+I hurt my back lifting something,injury
+I have swelling after a fall,injury
+I burned my finger,injury
+I hit my head accidentally,injury
+My wrist hurts after I fell,injury
+I have a wound on my leg,injury
+I feel tired all the time,fatigue
+I have unusual weakness,fatigue
+I feel exhausted,fatigue
+I have no energy,fatigue
+I have been feeling tired for a week,fatigue
+I feel weak throughout the day,fatigue
+I get tired very easily,fatigue
+I wake up feeling exhausted,fatigue
+I feel drained and fatigued,fatigue
+I have persistent tiredness,fatigue
+I have fever and cough,fever|cough
+I have a cough along with fever,fever|cough
+I feel feverish and I am coughing,fever|cough
+My fever started and now I have a cough,fever|cough
+I have headache and fever,headache|fever
+I have a fever with body ache and headache,headache|fever
+My stomach hurts and I have a fever,abdominal_pain|fever
+I have cough and chest discomfort,cough|chest_pain
+I feel dizzy and have a headache,dizziness|headache
+I have a rash and itching on my skin,skin_problem
+"I have fever, cough, and headache",fever|cough|headache
+My stomach hurts and I feel dizzy,abdominal_pain|dizziness
+I feel weak and have a fever,fever|fatigue
+I have a cough and feel very tired,cough|fatigue
